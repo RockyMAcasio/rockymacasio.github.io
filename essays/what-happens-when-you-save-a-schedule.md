@@ -10,7 +10,7 @@ labels:
   - EBICSA
 ---
 
-<img src="..images/design_patterns.jpg">
+<img src="..img/design_patterns.jpg">
 
 # What Happens When You Save a Schedule? 
 
