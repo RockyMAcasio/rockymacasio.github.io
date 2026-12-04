@@ -10,6 +10,10 @@ labels:
   - EBICSA
 ---
 
+<img src="..images/design_patterns.jpg">
+
+# What Happens When You Save a Schedule? 
+
 Design patterns are reusable ways to organize code around problems that come up in different projects. A pattern describes which part of the code handles each responsibility and how those parts work together. In EBICSA, the advising app my team built for ICS 314 at UH Mānoa, I used the **Facade** pattern to simplify saving a schedule and an **Adapter** approach to make course listings usable by the schedule generator.
 
 ### One call to save a schedule
@@ -29,3 +33,7 @@ I used the parser to translate between those formats. In this example, it turns 
 The parser works as an adapter because it lets the conflict checker work with data that was originally written for a different purpose. If the listings started spelling out the days, I’d change the parser. The conflict checker could still compare days and time intervals the same way.
 
 These two examples helped me understand when to use each pattern. When several operations make up one request, I can use a facade to give the caller one entry point. When two parts of the code expect different formats, I can put the translation in an adapter. In both cases, I know where to make a change when a requirement comes up, whether it’s a new rule for duplicate schedules or a different way of writing meeting times.
+
+## AI Usage
+
+I received help from my AI regarding the implementation of the functions I used in developing code for my EBICSA pages, **Schedule Builder** and **My Pages**. It helped me recognize similar instances/methods we used in various parts of my code along with past assignments that I've coded for.
