@@ -10,9 +10,10 @@ labels:
   - EBICSA
 ---
 
-<img src="..img/design_patterns.jpg">
+<img src="/img/design_patterns.jpg" alt="Design patterns illustration">
 
-# What Happens When You Save a Schedule? 
+
+# What are Design Patterns?
 
 Design patterns are reusable ways to organize code around problems that come up in different projects. A pattern describes which part of the code handles each responsibility and how those parts work together. In EBICSA, the advising app my team built for ICS 314 at UH Mānoa, I used the **Facade** pattern to simplify saving a schedule and an **Adapter** approach to make course listings usable by the schedule generator.
 
