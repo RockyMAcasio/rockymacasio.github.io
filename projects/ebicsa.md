@@ -15,7 +15,7 @@ labels:
 summary: "A course planning app for UH Mānoa students. I built the schedule generator, the manual section picker, and the tools for saving, comparing and completing schedules."
 ---
 
-<img src="{{ site.baseurl }}img/landing.png" alt="EBICSA Landing Page" style="max-width: 100%; height: auto;">
+<img class="img-fluid" src="../img/landing.png" alt="EBICSA Landing Page">
 
 # What is EBICSA?
 
