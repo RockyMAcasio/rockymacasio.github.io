@@ -15,6 +15,8 @@ labels:
 summary: "A course planning app for UH Mānoa students. I built the schedule generator, the manual section picker, and the tools for saving, comparing and completing schedules."
 ---
 
+<img src="{{ site.baseurl }}/img/landing.png" alt="EBICSA Landing Page" style="max-width: 100%; height: auto;">
+
 EBICSA (Even Better ICS Advising) is a course planning app for UH Mānoa Information and Computer Sciences students. It starts where most advising tools stop: once you know which classes you need, it finds sections that fit around your other classes and work. Students can browse the Spring 2027 catalog, track completed courses, ask a Gemini-powered advising assistant questions, and build schedules around their own availability. Jonathan, Chicco, Rodemar and I built it for ICS 314. They built the catalog, the student profile and transcript import, and the advising chat. I built everything from picking courses and building a schedule to saving it and comparing it with other options.
 
 **My role:** Full-stack developer for Schedule Builder and My Schedules  
