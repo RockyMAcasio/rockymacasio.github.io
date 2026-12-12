@@ -63,9 +63,6 @@ I used the set of course reference numbers (CRNs) to identify a schedule's secti
 
 The biggest change for me was going from building a page that worked on its own to building features that depended on the rest of the app. A schedule could look right on the calendar and still fail to save if the deployed database was missing course data. Working through that taught me to check the catalog, server action and database as well as the interface. I also got more comfortable working through GitHub issues and pull requests, especially when changes to the catalog or student profiles affected my pages.
 
-## What's next
-
-I'm working on a larger Generator pass: an "available seats only" filter, ranking generated schedules by campus days, gaps and early or late classes, an option to generate while ignoring prerequisites (with a warning first), a grade-entry step when marking a schedule complete, and sample-plan progress for Writing Intensive and Foundations requirements. This is in progress and not merged yet.
 
 **Stack:** Next.js, React, TypeScript, React Bootstrap, PostgreSQL, Prisma, Auth.js, Playwright, Gemini, and Vercel.
 
