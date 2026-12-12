@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/fret-notes.png
+image: img/fret-notes-logo.svg
 title: "Fret Notes"
 date: 2026
 published: true
