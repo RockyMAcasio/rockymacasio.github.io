@@ -35,16 +35,14 @@ I built two ways to plan a schedule.
 
 I also wanted the app to explain what to do when it couldn't find a schedule. If two required sections overlap, the message points to the sections and their meeting times. If a course has no section in the selected time window, the student knows which preference to revisit. Courses a student has already completed are marked and left out of generation. When a prerequisite is missing, or recorded as complete without a grade, the builder shows the catalog requirement and asks the student to confirm. It warns but never blocks, since advisors sometimes grant exceptions.
 
-![EBICSA Schedule Builder showing planning preferences and a weekly calendar]({{ site.baseurl }}/img/ebicsa-schedule-builder.png)
-{: .img-fluid}
+<img src="{{ site.baseurl }}/img/ebicsa-schedule-builder.png" alt="EBICSA Schedule Builder showing planning preferences and a weekly calendar" style="max-width: 100%; height: auto;">
 
 
 ### My Schedules
 
 I moved saved schedules from browser storage to PostgreSQL so students could sign in and reopen their plans. Students can rename, bookmark, reorder and delete saved schedules. They can compare two schedules side by side, filter to only the differences in sections and meeting times, and see details like how many days each plan puts them on campus. At the end of a term, they can mark a schedule complete to move it into their history and add its courses to their Profile.
 
-![EBICSA My Schedules showing two saved schedules side by side]({{ site.baseurl }}/img/ebicsa-my-schedules.png)
-{: .img-fluid}
+<img src="{{ site.baseurl }}/img/ebicsa-my-schedules.png" alt="EBICSA My Schedules showing two saved schedules side by side" style="max-width: 100%; height: auto;">
 
 
 ### Polish
