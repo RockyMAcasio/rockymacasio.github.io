@@ -11,6 +11,8 @@ labels:
   - EBICSA
 ---
 
+<img width="600px" class="img-fluid" src="../img/ai-essay.png">
+
 ## I. Introduction
 
 At the beginning of ICS 314, I mostly used AI when I got stuck. I’d ask what a Git command did, where to put a piece of code, or why something on my page looked wrong. By the time we were working on our final project, I was using it almost every time I worked on a feature. What surprised me was how much the answer depended on what I told it about the project.
@@ -21,9 +23,9 @@ I mainly used ChatGPT and Codex for explanations, code, troubleshooting, and wri
 
 ## II. Personal Experience with AI
 
-### 1. Experience quizzes e.g. E18
+### 1. Experience quizzes
 
-For E31 and E32, the Browser History exercises, I was still getting used to switching Git branches and figuring out which HTML and CSS files to edit. For the columns exercise, I asked ChatGPT, “Can you show me exactly what to replace in `index.html` and `style.css`?” That made it easier to get started. The downside of replacing a whole file was that I could see the columns working and still have no idea which CSS rule made them work. Going back to the code and checking it against what I saw in the browser helped me understand the change.
+In E31 and E32, the Browser History exercises, I was still getting used to working on different Git branches. For the columns exercise, I asked ChatGPT to show me exactly what to replace in `index.html` and `style.css`. I liked having a place to start, but once I saw the columns on the page, I realized I couldn’t say which CSS rule had put them there. It made more sense when I went back and looked at what changed in the browser as I changed the CSS.
 
 ### 2. Practice quizzes
 
@@ -35,7 +37,7 @@ I tried to limit how much I used AI during quizzes. During the Banyans Kailua Re
 
 ### 4. Essays
 
-I wrote most of my essays myself because it was easier to explain my experience in my own words. I used ChatGPT more for E63, the design patterns essay. I told it, “Start first with answering the question, then going for examples.” I also asked it to be clearer about which patterns I had used in my own code. It helped me look at `saveSchedule` as an example of a facade and explain how the section parser turns course listings into something the conflict checker can use. The first draft sounded like I was listing things I worked on. I had to go back and explain why each example fit the pattern.
+ wrote most of my essays myself because it was easier to talk about what I did in my own words. For E63, my design patterns essay, I asked ChatGPT to start by answering what a design pattern is and then get into my examples. When I read the draft, it sounded like I was just listing features I worked on. I wanted to explain why `saveSchedule` was an example of a facade. From the page’s point of view, saving takes one call, even though the server has several things to check before a schedule can be saved. I understood the pattern better once I could explain it using the code I worked on.
 
 ### 5. Final project
 
@@ -71,7 +73,7 @@ I asked ChatGPT to help update `project_context.md` for EBICSA and “note what 
 
 ### 13. Quality assurance
 
-During the TypeScript testing exercise, I told ChatGPT, “It now says No magic Number: -1.” It helped me figure out what ESLint was pointing at. I still needed to know why the test used `-1` before I could give that value a meaningful name or decide how to handle it. I also learned to check different things when testing EBICSA. Passing ESLint meant the code followed our lint rules. With Playwright, I could check something I actually cared about as a user, like whether a schedule appeared in My Schedules after I saved it.
+In the TypeScript testing exercise, I asked ChatGPT about the ESLint message “No magic Number: -1.” It pointed me to the value in the test, and I had to go back and understand what `-1` meant there. On EBICSA, I got more familiar with using Playwright too. Even after the code passed lint, I wanted to see what a student would see after clicking Save. Could I open My Schedules and find the schedule I just made? That was a separate thing I could check in the browser.
 
 ### 14. Other uses in ICS 314 not listed
 
@@ -79,19 +81,20 @@ I also used AI to mock up cleaner versions of Schedule Builder and My Schedules.
 
 ## III. Impact on Learning and Understanding
 
-AI made it easier for me to ask questions as I went. When I was learning how schedule saving worked, I could stop at the part I didn’t understand and ask why the React page needed to send the request to the server. Following one schedule through the code helped me see the difference between what’s on the page and what’s actually saved in PostgreSQL. That made more sense to me once it was something I had to build.
+One thing I liked about using AI was that I could stop at the part I didn’t understand. When I was learning the save flow, I could ask why the React page had to send a request to the server. I’d seen data stored in a browser before. Seeing a schedule show up under a student’s account helped me understand what changes when the data lives in PostgreSQL.
 
-I also got better at noticing when I’d followed instructions without really understanding them. One thing that helped was changing the example and seeing if I could predict what would happen. What if I saved the same schedule under a different name? What if an online class didn’t have a meeting day? Questions like those made me think about how the feature should work before I checked what the code actually did.
+I could also move through an exercise so quickly that I didn’t notice where I stopped understanding it. I started testing myself by changing the example a little. If a class is online and has no set meeting day, what should happen when I filter for Mondays? I’d try to come up with my own answer and then see what the code did. Sometimes that showed me I still had a question about the feature itself.
+
 
 ## IV. Practical Applications
 
-I’ve also used ChatGPT at my job as a Multimedia Student Technician. One time, a professor reported that a classroom computer wasn’t working. We pulled it out to test it, and it showed a boot-device error when we turned it on. I shared a photo of the screen and asked where to start. After we made a change and got into Windows, I asked what that result told us. ChatGPT helped me make sense of what I was seeing, but we had to test the actual computer to see what happened. It reminded me of troubleshooting EBICSA on Vercel. An AI answer can give me a place to look, and checking the system is how I find out what’s actually going on.
+I’ve used ChatGPT at my job as a Multimedia Student Technician too. A professor reported that a classroom computer wasn’t working, so we pulled it out to test it. When we turned it on, it showed a boot-device error. I sent ChatGPT a photo and asked where we could start. After we changed a setting and got into Windows, I asked what that told us. It reminded me of debugging our app on Vercel. I could use an answer to narrow down what to look at, then go back to the computer or the deployed app and see what was happening there. I believe in the future AI could be integrated into the kinds of systems troubleshooting can be and how people in fields such as IT can strengthen their skills using AI as a tool for success.
 
 ## V. Challenges and Opportunities
 
-One thing that got frustrating was when AI gave me code that made sense on its own but didn’t fit our project. It might suggest editing our database schema without knowing a teammate was already working on it. I started getting better answers when I told it which feature I was working on, which files were mine, and what behavior we already had. That took a little longer to explain, but it saved time when I got back to the code.
+One thing I found frustrating was getting code that looked like it would work until I tried to fit it into our project. An answer might tell me to change the Prisma schema, even though that was a file my teammate owned. Over time, I got more specific about what I was working on and which files I could edit. I used to think giving all that context would slow me down. After going back to correct suggestions that touched the wrong files, I could see why it was worth explaining up front.
 
-We had a different kind of challenge with the AI chat inside EBICSA. One case I wanted to check was what it would tell a student asking about ICS 311 if their profile showed they took ICS 211 but didn’t include a grade. I’d want it to mention the C-or-better requirement and ask the student to confirm their grade. I think that would make a good exercise in ICS 314. Students could look at the AI’s answer, compare it with the course catalog and the student’s profile, and check whether it assumed anything it couldn’t know.
+Using Gemini in EBICSA made me think about what a student might take for granted in an answer. One case I wanted to check was what the chat would say about ICS 311 if a student had listed ICS 211 as completed but left the grade blank. I’d want it to explain the C-or-better requirement and ask the student to confirm their grade. I think that would make a good class exercise. Students could read the answer alongside the catalog and the profile and decide whether the chat had enough information to say the prerequisite was met.
 
 ## VI. Comparative Analysis
 
@@ -101,7 +104,7 @@ I remembered more when I tried the exercise first. If I asked for the whole solu
 
 ## VII. Future Considerations
 
-I think students will spend more time working with AI tools that can read a whole repository, change files, and run tests. I started thinking about that when I put together the EBICSA context for Codex. Giving it a GitHub issue was a start. It also needed to know which files we were allowed to change and how we’d check that the feature worked. I’d like to see more assignments where students get to use an AI tool for a small change and then explain what they checked and what they ended up changing themselves.
+When I put together the EBICSA context for Codex, I started thinking about what students will need to practice as AI tools get better at working across a repository. I could give Codex a GitHub issue, but I also had to explain which parts of the project belonged to my teammates and what I’d look for when I tested the change. I’d like to see a class assignment where students try a small change themselves, ask AI about the part they got stuck on, and then show what they did with the answer. I’d be interested in seeing what different students chose to check, even if they all started with the same problem.
 
 ## VIII. Conclusion
 
