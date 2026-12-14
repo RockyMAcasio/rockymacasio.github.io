@@ -111,3 +111,7 @@ When I put together the EBICSA context for Codex, I started thinking about what 
 ICS 314 changed how I use AI. At first, I wanted the steps or the code so I could get moving. By the time I was working on EBICSA, I cared more about whether the answer fit what my team was building and whether I could explain why it worked. I still like getting help when I’m stuck. I’ve just gotten better at asking for it and checking what I get back.
 
 If I could change how AI is used in the course, I’d give students time to try a problem themselves and then let them use AI to work through what they got stuck on. I’d have them show one prompt they used, one thing they checked, and one decision they made after seeing the answer. I’m also interested in learning more about machine learning and context engineering. Working on EBICSA made me curious about both how these tools work and how much better they can help when you give them the right information.
+
+## Use of AI
+
+I used ChatGPT as my AI to double check my sentence structure, and to go back in previous chats to find references of the way I used and prompted it. For example, some coding assignments such as E20 live in a past chat, so having it be able to find that chat and reference it was very useful, instead of me manually having to find a chat that adheres to one of the example topics above.
