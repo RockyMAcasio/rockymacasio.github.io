@@ -1,16 +1,16 @@
 {
   "basics": {
     "name": "Rocky Matthew Acasio",
-    "label": "Student",
+    "label": "Computer Science Student at UH Mānoa",
     "picture": "https://github.com/rockymacasio.png",
     "email": "rocky99@hawaii.edu",
     "phone": "808-345-9295",
     "website": "https://rockymacasio.github.io",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Spring, 2028.",
+    "summary": "I’m pursuing a B.S. in Computer Science at UH Mānoa and expect to graduate in May 2028. I like building web apps for everyday tasks and experimenting with interactive media and browser games.",
     "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
-      { "network": "github", "username": "rockymacasio", "url": "http://github.com/rockymacasio" },
-      { "network": "linkedin", "username": "rockymacasio", "url": "https://www.linkedin.com/in/rocky-matthew-acasio-05194a431/" },
+      { "network": "github", "username": "rockymacasio", "url": "https://github.com/rockymacasio" },
+      { "network": "linkedin", "username": "rockymacasio", "url": "https://www.linkedin.com/in/rocky-matthew-acasio-05194a431/" }
     ]
   },
   "interests": [
@@ -22,18 +22,22 @@
   ],
   "skills": [
     {
-      "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Javascript", "Typescript" ]
+      "name": "Languages",
+      "keywords": [ "TypeScript", "JavaScript", "C", "C++", "Java" ]
     },
     {
-      "name": "Toolsets/OS",
-      "keywords": [ "Eclipse IDE", "Git/GitHub", "g++" ]
+      "name": "Frameworks and Libraries",
+      "keywords": [ "Next.js", "React", "React Bootstrap" ]
+    },
+    {
+      "name": "Databases and Tools",
+      "keywords": [ "PostgreSQL", "Prisma", "Playwright", "Git", "GitHub", "Vercel", "Eclipse IDE", "g++" ]
     }
   ],
   "education": [
     {
-      "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Science (expected Spring, 2028)",
+      "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
+      "area": "Computer Science (expected May 2028)",
       "studyType": "B.S.",
       "startDate": "2024-08-24",
       "endDate": "Present",
@@ -43,16 +47,15 @@
   ],
   "work": [
     {
-      "company": "UH Manoa Center for Instructional Support",
+      "company": "UH Mānoa Center for Instructional Support",
       "position": "Multimedia Technician I",
       "website": "https://www.cis.hawaii.edu/",
       "startDate": "2026-03-01",
       "endDate": "Present",
-      "summary": "Currently working as a student employee to assist with the CIS department on-campus.",
+      "summary": "Provide audiovisual support for instruction on campus.",
       "highlights": [
-        "Provided customer-facing support for faculty, staff, and clients",
-        "Communicated professionally with clients through email and in-person support",
-        "Troubleshoot AV equipment in classrooms and for clients"
+        "Troubleshoot classroom AV equipment and help faculty and staff resolve issues in person",
+        "Respond to equipment questions and support requests by email and in person"
       ]
     },
     {
@@ -70,16 +73,15 @@
     },
 
     {
-      "company": "Four Seasons Hualalai",
+      "company": "Four Seasons Resort Hualālai",
       "position": "IT Clerk Intern",
       "website": "https://www.fourseasons.com/hualalai/",
       "startDate": "2025-06-01",
       "endDate": "2025-08-10",
-      "summary": "Worked as a Summer intern to help the IT department at Four Seasons.",
+      "summary": "Supported the resort’s IT team during a summer internship.",
       "highlights": [
-        "Manage and organize data on spreadsheets",
-        "Assisted guests with technical and service-related issues in a luxury resort environment",
-        "Labor to organize hardware and e-waste"
+        "Helped guests resolve technical issues and assisted the IT team with network support",
+        "Organized IT hardware and electronic waste and maintained department spreadsheets"
       ]
     }
   ],
