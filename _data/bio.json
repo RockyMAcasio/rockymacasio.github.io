@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Rocky Matthew Acasio",
-    "label": "Computer Science Student at UH Mānoa",
+    "label": "Computer Science Student at UH Mānoa | Multimedia Technician",
     "picture": "https://github.com/rockymacasio.png",
     "email": "rocky99@hawaii.edu",
     "phone": "808-345-9295",
     "website": "https://rockymacasio.github.io",
-    "summary": "I’m pursuing a B.S. in Computer Science at UH Mānoa and expect to graduate in May 2028. I like building web apps for everyday tasks and experimenting with interactive media and browser games.",
+    "summary": "I’m pursuing a B.S. in Computer Science at UH Mānoa and expect to graduate in May 2028. I am interested in Machine Language and AI systems, as well as Networking and IT Infrastructure.",
     "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
     "profiles": [
       { "network": "github", "username": "rockymacasio", "url": "https://github.com/rockymacasio" },
@@ -14,11 +14,9 @@
     ]
   },
   "interests": [
-    { "name": "Interactive media" },
-    { "name": "Software Engineering" },
-    { "name": "Information Technology" },
-    { "name": "AI Engineering" },
-    { "name": "Video Game Design" }
+    { "name": "AI Systems and Agent Memory" },
+    { "name": "Networking and IT Infrastructure" },
+    { "name": "Full-Stack Development" }
   ],
   "skills": [
     {
