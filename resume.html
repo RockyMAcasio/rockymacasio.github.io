@@ -80,8 +80,9 @@ layout: home
             <div class="col-9">
               <p class="m-0"><b>{{ entry.institution }}</b></p>
               <p class="m-0">{{ entry.studyType }}, {{ entry.area }}</p>
-              {% if entry.courses %}
-                <ul>
+              {% if entry.courses.size > 0 %}
+                <p class="mt-2 mb-1 fw-semibold">Relevant Coursework</p>
+                <ul class="mb-0">
                   {% for course in entry.courses %}
                     <li>{{ course }}</li>
                   {% endfor %}

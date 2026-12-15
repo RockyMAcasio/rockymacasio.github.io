@@ -41,7 +41,20 @@
       "startDate": "2024-08-24",
       "endDate": "Present",
       "courses": [
+        "ICS 211 - Introduction to Computer Science II",
+        "ICS 212 - Program Structure",
+        "ICS 141 - Discrete Mathematics for Computer Science I",
+        "ICS 241 - Discrete Mathematics for Computer Science II",
+        "ICS 314 - Software Engineering I",
+        "ICS 355 - Security and Trust I",
+        "MATH 242 - Calculus II"
       ]
+    },
+    {
+      "institution": "Konawaena High School, Kealakekua, HI",
+      "area": "Valedictorian, Class of 2024",
+      "studyType": "High School Diploma",
+      "endDate": "2024"
     }
   ],
   "work": [
@@ -53,8 +66,9 @@
       "endDate": "Present",
       "summary": "Provide audiovisual support for instruction on campus.",
       "highlights": [
-        "Troubleshoot classroom AV equipment and help faculty and staff resolve issues in person",
-        "Respond to equipment questions and support requests by email and in person"
+        "Diagnose and resolve classroom AV issues for faculty and staff",
+        "Assist faculty and staff with AV equipment loans",
+        "Handle service tickets and respond to support requests by email and in person"
       ]
     },
     {
