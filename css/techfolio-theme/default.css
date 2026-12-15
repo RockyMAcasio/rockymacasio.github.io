@@ -1,50 +1,215 @@
-/* Default theme. Simple, yet elegant. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
 
-/* Use Open Sans as the default sans serif font. */
-@import url("https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,700|Source+Code+Pro:300,400,500,700");
-
-/* See https://getbootstrap.com/docs/5.2/customize/css-variables/#root-variables for variables to override. */
 :root {
-  --bs-font-sans-serif: "Open Sans", sans-serif;
-  --bs-link-color: var(--bs-blue);
-  --tf-pill-bg: var(--bs-gray);
-  --tf-icon-fill: var(--bs-gray);
-  --tf-icon-hover: var(--bs-gray-500);
-  --tf-page-bg-color: var(--bs-white);
-  --tf-footer-bg-color: var(--bs-gray-200);
-  --tf-projects-bg-color: var(--bs-gray-100);
+  --portfolio-navy: #10243a;
+  --portfolio-ink: #152c43;
+  --portfolio-muted: #435d74;
+  --portfolio-link: #075889;
+  --portfolio-accent: #5eb9ff;
+  --portfolio-canvas: #f7fafd;
+  --portfolio-panel: #eaf4ff;
+  --portfolio-hero: #ddebfa;
+  --portfolio-nav-text: #dbeeff;
+  --portfolio-border: #cfdfef;
+  --portfolio-radius: 8px;
+  --portfolio-section-space: clamp(2.5rem, 5vw, 4.5rem);
+  --portfolio-heading-font: "Space Grotesk", system-ui, sans-serif;
+  --bs-body-font-family: "Inter", system-ui, sans-serif;
+  --bs-body-color: var(--portfolio-ink);
+  --bs-body-bg: var(--portfolio-canvas);
+  --bs-body-line-height: 1.65;
+  --bs-link-color: var(--portfolio-link);
+  --bs-link-hover-color: var(--portfolio-navy);
+  --tf-pill-bg: var(--portfolio-panel);
+  --tf-icon-fill: var(--portfolio-link);
+  --tf-icon-hover: var(--portfolio-navy);
 }
 
-/* Format social media icons */
-.tf-social {
-  display: inline-block;
-  fill: var(--tf-icon-fill);
-  height: 1.5em;
-  vertical-align: -.1em;
-  width: 1.5em;
-  transition: 0.2s;
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--portfolio-heading-font);
+  font-weight: 700;
+  line-height: 1.18;
 }
 
-.tf-social:hover {
-  fill: var(--tf-icon-hover);
+.display-4,
+.display-5,
+.display-6 {
+  font-weight: 700;
+  letter-spacing: -0.035em;
 }
 
 a {
-  text-decoration: none;
+  text-underline-offset: 0.18em;
 }
 
-@media (max-width: 500px) {
-  .navbar-brand {
-    display: none;
-  }
-
-  .navbar-brand-mobile {
-    display: inline;
-  }
+a:focus-visible {
+  outline: 2px solid var(--portfolio-link);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
-/* Simplify the styling of the bottom of Essay cards. */
+.portfolio-header {
+  background-color: var(--portfolio-navy);
+  border-bottom: 3px solid var(--portfolio-accent);
+  padding-block: 0.75rem;
+}
+
+.portfolio-header .container {
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+.portfolio-header .navbar-brand {
+  color: white;
+  font: 700 1.15rem var(--portfolio-heading-font);
+}
+
+.portfolio-header .nav-link {
+  color: var(--portfolio-nav-text);
+  font-weight: 600;
+}
+
+.portfolio-header a:hover {
+  color: var(--portfolio-accent);
+}
+
+.portfolio-header a:focus-visible {
+  outline-color: var(--portfolio-accent);
+}
+
+.portfolio-footer {
+  background: #dfedfa;
+  border-top: 1px solid var(--portfolio-border);
+  padding-block: 1.25rem;
+  text-align: right;
+}
+
+.portfolio-hero {
+  background: linear-gradient(115deg, var(--portfolio-canvas), var(--portfolio-hero));
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.portfolio-portrait {
+  width: clamp(10rem, 23vw, 17rem);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 5px solid white;
+  box-shadow: 0 12px 32px rgb(16 36 58 / 16%);
+}
+
+.portfolio-role {
+  color: var(--portfolio-link);
+  font-weight: 700;
+}
+
+.portfolio-hero .lead {
+  max-width: 54ch;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 400;
+}
+
+.portfolio-hero hr {
+  border-color: var(--portfolio-muted);
+}
+
+.tf-social {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: -0.15em;
+  fill: var(--tf-icon-fill);
+  transition: fill 0.15s ease;
+}
+
+.tf-social:hover,
+a:focus-visible .tf-social {
+  fill: var(--tf-icon-hover);
+}
+
+.portfolio-section,
+.portfolio-article {
+  padding-block: var(--portfolio-section-space);
+}
+
+.portfolio-projects {
+  background: var(--portfolio-panel);
+  border-block: 1px solid var(--portfolio-border);
+}
+
+.card {
+  border: 1px solid var(--portfolio-border);
+  border-radius: var(--portfolio-radius);
+  box-shadow: 0 4px 16px rgb(16 36 58 / 5%);
+  overflow: hidden;
+}
+
+.card-body {
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+}
+
+.card-title {
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+}
+
+.card-title small,
+.portfolio-article .date {
+  color: var(--portfolio-muted);
+  font: 600 0.875rem var(--bs-body-font-family);
+}
+
+.portfolio-project-media {
+  background: var(--portfolio-canvas);
+  padding: 1.25rem;
+}
+
+.portfolio-project-media img {
+  max-height: 225px;
+  object-fit: contain;
+}
+
+.card .badge {
+  color: var(--portfolio-link);
+  background: var(--tf-pill-bg);
+  padding: 0.45rem 0.65rem;
+  font-weight: 600;
+}
+
 .card-footer {
-  background-color: var(--bs-white);
-  border-top: none;
+  padding: 0 1.75rem 1.5rem;
+  background: white;
+  border-top: 0;
+}
+
+.card .btn-outline-dark {
+  --bs-btn-color: var(--portfolio-navy);
+  --bs-btn-bg: var(--portfolio-accent);
+  --bs-btn-border-color: var(--portfolio-accent);
+  --bs-btn-hover-color: white;
+  --bs-btn-hover-bg: var(--portfolio-link);
+  --bs-btn-hover-border-color: var(--portfolio-link);
+  --bs-btn-active-bg: var(--portfolio-navy);
+  --bs-btn-active-border-color: var(--portfolio-navy);
+  --bs-btn-border-radius: var(--portfolio-radius);
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+}
+
+.portfolio-article {
+  max-width: 76ch;
+}
+
+.portfolio-article img {
+  max-width: 100%;
+  height: auto;
+}
+
+.portfolio-article h2,
+.portfolio-article h3 {
+  margin-top: 2rem;
+}
+
+.portfolio-article pre {
+  padding: 1rem;
+  border-radius: var(--portfolio-radius);
 }
