@@ -4,6 +4,7 @@ type: essay
 title: "Asking Questions the Smart Way"
 date: 2026-09-10
 published: true
+featured: true
 labels:
   - Software Engineering
   - Stack Overflow

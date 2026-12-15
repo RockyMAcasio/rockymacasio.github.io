@@ -4,6 +4,7 @@ type: essay
 title: "What Happens When You Save a Schedule?"
 date: 2026-12-03
 published: true
+featured: true
 labels:
   - Design Patterns
   - Software Engineering

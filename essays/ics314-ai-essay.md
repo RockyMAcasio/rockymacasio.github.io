@@ -4,6 +4,7 @@ type: essay
 title: "Learning to Use AI Effectively"
 date: 2026-12-11
 published: true
+featured: true
 labels:
   - Artificial Intelligence
   - Software Engineering

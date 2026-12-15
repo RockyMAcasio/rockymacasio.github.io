@@ -4,6 +4,7 @@ type: essay
 title: "My Story in Software Engineering"
 date: 2026-12-14
 published: true
+featured: true
 labels:
   - Software Engineering
   - ICS 314
