@@ -49,18 +49,14 @@ a:focus-visible {
 
 .portfolio-header {
   background-color: var(--portfolio-navy);
-  border-bottom: 3px solid var(--portfolio-accent);
-  padding-block: 0.75rem;
-}
-
-.portfolio-header .container {
-  flex-wrap: wrap;
-  gap: 0.25rem 1.25rem;
+  border-bottom: 1px solid var(--portfolio-accent);
+  line-height: 1.5;
 }
 
 .portfolio-header .navbar-brand {
   color: white;
-  font: 700 1.15rem var(--portfolio-heading-font);
+  font-family: var(--portfolio-heading-font);
+  font-weight: 700;
 }
 
 .portfolio-header .nav-link {
@@ -74,6 +70,12 @@ a:focus-visible {
 
 .portfolio-header a:focus-visible {
   outline-color: var(--portfolio-accent);
+}
+
+@media (max-width: 500px) {
+  .portfolio-header .navbar-brand {
+    display: none;
+  }
 }
 
 .portfolio-footer {
