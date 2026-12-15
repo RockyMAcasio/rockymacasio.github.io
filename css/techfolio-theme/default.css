@@ -8,6 +8,7 @@
   --portfolio-accent: #5eb9ff;
   --portfolio-canvas: #f7fafd;
   --portfolio-panel: #eaf4ff;
+  --portfolio-nav-text: #dbeeff;
   --portfolio-border: #cfdfef;
   --portfolio-radius: 8px;
   --portfolio-section-space: clamp(2.5rem, 5vw, 4.5rem);
@@ -46,10 +47,33 @@ a:focus-visible {
   border-radius: 2px;
 }
 
-@media (max-width: 500px) {
-  header .navbar-brand {
-    display: none;
-  }
+.portfolio-header {
+  background-color: var(--portfolio-navy);
+  border-bottom: 3px solid var(--portfolio-accent);
+  padding-block: 0.75rem;
+}
+
+.portfolio-header .container {
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+.portfolio-header .navbar-brand {
+  color: white;
+  font: 700 1.15rem var(--portfolio-heading-font);
+}
+
+.portfolio-header .nav-link {
+  color: var(--portfolio-nav-text);
+  font-weight: 600;
+}
+
+.portfolio-header a:hover {
+  color: var(--portfolio-accent);
+}
+
+.portfolio-header a:focus-visible {
+  outline-color: var(--portfolio-accent);
 }
 
 .portfolio-footer {
