@@ -33,7 +33,7 @@ I got a feel for this while reviewing my teammates’ pull requests. Sometimes I
 
 I could use that same approach if I contributed to an open source command-line tool. If a command failed, I’d include the command I ran, what I expected to happen, and the error I got. The maintainer might be working on a different computer and have no idea what I was doing when it failed. Giving them the steps would make it easier for them to see what I saw.
 
- ## Configuration Management
+## Configuration Management
  
 Configuration management is how a team tracks and controls changes to the things that affect how its software is built and run. That includes the source code, dependency versions, and environment settings. Git helped us keep track of changes to the code, and working on EBICSA showed me how much the environment mattered too.
 
