@@ -1,10 +1,12 @@
 ---
 layout: project
 type: project
-image: img/ebicsa-logo.svg
+image: img/ebicsa-schedule-builder.png
+image_alt: "EBICSA Schedule Builder showing planning preferences and a weekly calendar"
 title: "Even Better ICS Advising (EBICSA)"
 date: 2026
 published: true
+featured_order: 1
 labels:
   - TypeScript
   - Next.js
@@ -15,7 +17,7 @@ labels:
 summary: "A course planning app for UH Mānoa students. I built the schedule generator, the manual section picker, and the tools for saving, comparing and completing schedules."
 ---
 
-<img class="img-fluid" src="../img/landing.png" alt="EBICSA Landing Page">
+<img class="img-fluid rounded mb-3" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
 
 # What is EBICSA?
 
@@ -39,9 +41,6 @@ I built two ways to plan a schedule.
 
 I also wanted the app to explain what to do when it couldn't find a schedule. If two required sections overlap, the message points to the sections and their meeting times. If a course has no section in the selected time window, the student knows which preference to revisit. Courses a student has already completed are marked and left out of generation. When a prerequisite is missing, or recorded as complete without a grade, the builder shows the catalog requirement and asks the student to confirm. It warns but never blocks, since advisors sometimes grant exceptions.
 
-<img src="{{ site.baseurl }}/img/ebicsa-schedule-builder.png" alt="EBICSA Schedule Builder showing planning preferences and a weekly calendar" style="max-width: 100%; height: auto;">
-
-
 ### My Schedules
 
 I moved saved schedules from browser storage to PostgreSQL so students could sign in and reopen their plans. Students can rename, bookmark, reorder and delete saved schedules. They can compare two schedules side by side, filter to only the differences in sections and meeting times, and see details like how many days each plan puts them on campus. At the end of a term, they can mark a schedule complete to move it into their history and add its courses to their Profile.
@@ -49,15 +48,15 @@ I moved saved schedules from browser storage to PostgreSQL so students could sig
 <img src="{{ site.baseurl }}/img/ebicsa-my-schedules.png" alt="EBICSA My Schedules showing two saved schedules side by side" style="max-width: 100%; height: auto;">
 
 
-### Polish
-
-Late in the project I added animation and design polish across both pages. Preferred courses slide into their list, and the calendar animates in when a schedule opens. Loading, success and error messages are consistent, and the Compare Schedules view was tidied up.
-
-## A problem I worked through
+## Preventing duplicate saves
 
 Preventing duplicate saves took more thought than I expected. A student could rename a schedule or add the same sections in a different order. It should still count as the same schedule. If they switch to another section of the same course, they should be able to save that as a new option.
 
 I used the set of course reference numbers (CRNs) to identify a schedule's sections and scoped the check to the signed-in student, so another student can save the same combination. I put the check inside the database write, under a per-user lock, so it also holds when someone saves from two tabs close together. When the app finds a duplicate, it links the student to the schedule they already saved. I added Playwright coverage for the duplicate flow, suggested names and reopening a saved schedule. [Duplicate-save pull request](https://github.com/ebicsa-uhm/ebicsa/pull/76)
+
+## Interface polish
+
+Late in the project I added animation and design polish across both pages. Preferred courses slide into their list, and the calendar animates in when a schedule opens. Loading, success and error messages are consistent, and the Compare Schedules view was tidied up.
 
 ## What I learned
 

@@ -5,6 +5,7 @@ image: img/fret-notes-logo.svg
 title: "Fret Notes"
 date: 2026
 published: true
+featured_order: 2
 labels:
   - TypeScript
   - HTML

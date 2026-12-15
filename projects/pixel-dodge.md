@@ -5,6 +5,7 @@ image: img/pixel-dodge.png
 title: "Pixel Dodge"
 date: 2026
 published: true
+featured_order: 3
 labels:
   - TypeScript
   - HTML Canvas

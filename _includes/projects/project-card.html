@@ -1,7 +1,7 @@
 <div class="card mb-3">
   <div class="row g-0">
-    <div class="col-sm-6 col-md-4">
-      <img src="{{ site.baseurl }}/{{ include.page.image }}" height="225px" class="rounded-start">
+    <div class="col-sm-6 col-md-4 d-flex align-items-center justify-content-center">
+      <img src="{{ site.baseurl }}/{{ include.page.image }}" alt="{{ include.page.image_alt | escape }}" class="img-fluid rounded" style="max-height: 225px; object-fit: contain;">
     </div>
     <div class="col-sm-6 col-md-8">
       <div class="card-body">
@@ -12,8 +12,8 @@
           <span style="background-color: var(--tf-pill-bg)" class="badge rounded-pill">{{ label }}</span>
           {% endfor %}
         </p>
-        {% if page.projecturl %}
-        <a href="{{ page.projecturl }}" class="btn btn-outline-dark">Project Site</a>
+        {% if include.page.projecturl %}
+        <a href="{{ include.page.projecturl }}" class="btn btn-outline-dark">Project Site</a>
         {% else %}
         <a href="{{ site.baseurl}}{{ include.page.url }}" class="btn btn-outline-dark">Read More</a>
         {% endif %}
