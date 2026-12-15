@@ -8,7 +8,6 @@
   --portfolio-accent: #5eb9ff;
   --portfolio-canvas: #f7fafd;
   --portfolio-panel: #eaf4ff;
-  --portfolio-hero: #ddebfa;
   --portfolio-nav-text: #dbeeff;
   --portfolio-border: #cfdfef;
   --portfolio-radius: 8px;
@@ -85,16 +84,17 @@ a:focus-visible {
 }
 
 .portfolio-hero {
-  background: linear-gradient(115deg, var(--portfolio-canvas), var(--portfolio-hero));
-  padding-block: clamp(3rem, 7vw, 5.5rem);
+  background: white;
+  padding-block: clamp(2rem, 4vw, 3.5rem);
 }
 
 .portfolio-portrait {
-  width: clamp(10rem, 23vw, 17rem);
+  width: clamp(12rem, 29vw, 21rem);
+  max-width: 100%;
+  height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  border: 5px solid white;
-  box-shadow: 0 12px 32px rgb(16 36 58 / 16%);
+  border: 2px solid var(--portfolio-navy);
 }
 
 .portfolio-role {
@@ -103,8 +103,8 @@ a:focus-visible {
 }
 
 .portfolio-hero .lead {
-  max-width: 54ch;
-  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  max-width: 65ch;
+  font-size: clamp(1rem, 1.6vw, 1.125rem);
   font-weight: 400;
 }
 

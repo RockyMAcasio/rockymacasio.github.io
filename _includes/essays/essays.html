@@ -10,15 +10,18 @@
     <div class="row g-3">
       {% assign essay_pages = site.pages | where: "type", "essay" | where_exp: "essay", "essay.draft != true" | sort: "date" | reverse %}
       {% assign listed_essays = essay_pages %}
-      {% if include.featured_only %}
-        {% assign listed_essays = essay_pages | where: "featured", true %}
+      {% if include.limit %}
+        {% assign featured_essays = essay_pages | where: "featured", true %}
+        {% assign other_essays = essay_pages | where_exp: "essay", "essay.featured != true" %}
+        {% assign listed_essays = featured_essays | concat: other_essays %}
       {% endif %}
-      {% for essay in listed_essays %}
-        {% include essays/essay-card.html page=essay featured_only=include.featured_only %}
+      {% assign essay_limit = include.limit | default: listed_essays.size %}
+      {% for essay in listed_essays limit:essay_limit %}
+        {% include essays/essay-card.html page=essay %}
       {% endfor %}
     </div>
 
-    {% if include.featured_only and essay_pages.size > listed_essays.size %}
+    {% if essay_pages.size > essay_limit %}
       <p class="text-center pt-4"><a href="{{ site.baseurl }}/essays/">See all {{ essay_pages.size }} essays</a></p>
     {% endif %}
 
