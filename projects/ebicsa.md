@@ -1,8 +1,7 @@
 ---
 layout: project
 type: project
-image: img/ebicsa-schedule-builder.png
-image_alt: "EBICSA Schedule Builder showing planning preferences and a weekly calendar"
+image: img/ebicsa-logo.svg
 title: "Even Better ICS Advising (EBICSA)"
 date: 2026
 published: true
@@ -17,7 +16,7 @@ labels:
 summary: "A course planning app for UH Mānoa students. I built the schedule generator, the manual section picker, and the tools for saving, comparing and completing schedules."
 ---
 
-<img class="img-fluid rounded mb-3" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+<img class="img-fluid rounded mb-3" src="{{ '/img/ebicsa-schedule-builder.png' | relative_url }}" alt="EBICSA Schedule Builder showing planning preferences and a weekly calendar">
 
 # What is EBICSA?
 
