@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "AI Becomes Everyday Life"
+title: "Learning to Use AI Effectively"
 date: 2026-12-11
 published: true
 labels:
