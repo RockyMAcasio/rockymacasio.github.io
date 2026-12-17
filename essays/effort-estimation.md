@@ -10,6 +10,9 @@ labels:
   - EBICSA
 ---
 
+<img width="600px" class="img-fluid" src="../img/effort-estimate.jpg">
+
+
 ## Effort Estimation for EBICSA
 
 When I estimated my EBICSA issues, I looked at what each one actually asked for and made my best guess at the time it would take. A lot of the work wasn't coding. Our group planned in a group chat so everyone knew who owned what, and I counted that coordination as non-coding effort. For coding, I padded my estimates because I knew I'd end up revising things after my first pass.
